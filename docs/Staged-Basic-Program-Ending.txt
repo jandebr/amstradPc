@@ -5,5 +5,5 @@ Source code			Ends?		Staged code
 END					Yes			GOTO ending macro
 STOP 				Yes			GOTO ending macro
 ON BREAK STOP		Yes			ON BREAK GOSUB ending macro
-GOTO loop			No			Preserves GOTO loop (requires Break-Interrupt to end)
-Code horizon		No			Inserts GOTO loop (requires Break-Interrupt to end)
+GOTO loop			No			Preserves GOTO loop (requires Break-Interrupt or Menu-Quit to end)
+Code horizon		No			Inserts GOTO loop (requires Break-Interrupt or Menu-Quit to end)
